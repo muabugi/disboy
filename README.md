@@ -1,2 +1,1 @@
 "# disboy" 
-"# discord_bot" 
