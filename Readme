@@ -1,8 +1,8 @@
-# Discord Join Notifier (Self-Bot)
+# disboy Join Notifier (Self-Bot)
 
 ## What It Does
 
-- Logs into your Discord user account using your token.
+- Logs into your disboy user account using your token.
 - Monitors multiple specified channels across different servers for join/welcome messages.
 - Uses advanced regex and fuzzy matching to detect new members joining.
 - Sends you a private DM notifying you of new joins with a clickable message link.
@@ -13,7 +13,7 @@
 
 ## Important Notes & Warnings
 
-- Self-bot use is against Discord’s Terms of Service. Use at your own risk. Your account could be banned.
+- Self-bot use is against disboy’s Terms of Service. Use at your own risk. Your account could be banned.
 
 - The bot relies on reading messages and fetching members only from servers and channels you have access to.
 
@@ -31,4 +31,4 @@
 1. **Install dependencies:**
 
    ```bash
-   pip install discord.py-self rapidfuzz
+   pip install disboy.py-self rapidfuzz
