@@ -1,0 +1,34 @@
+# Discord Join Notifier (Self-Bot)
+
+## What It Does
+
+- Logs into your Discord user account using your token.
+- Monitors multiple specified channels across different servers for join/welcome messages.
+- Uses advanced regex and fuzzy matching to detect new members joining.
+- Sends you a private DM notifying you of new joins with a clickable message link.
+- Attempts to send a tailored welcome message via DM to the new member.
+- Periodically cross-checks the full member lists of all servers to catch any joins missed by messages.
+- Tracks message edits and deletions to update or remove notifications.
+- Saves detected joins and known members cache to disk to persist between runs.
+
+## Important Notes & Warnings
+
+- Self-bot use is against Discord’s Terms of Service. Use at your own risk. Your account could be banned.
+
+- The bot relies on reading messages and fetching members only from servers and channels you have access to.
+
+- DM sending depends on recipient’s privacy settings; some users may block DMs from server members.
+
+- The fuzzy matching tries to find close username matches, but it might occasionally guess wrong.
+
+- Cache is saved to join_cache.json in the script folder to remember state between runs.
+
+- Make sure your user token is never shared or published
+
+
+## How to Use
+
+1. **Install dependencies:**
+
+   ```bash
+   pip install discord.py-self rapidfuzz
